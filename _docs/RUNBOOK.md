@@ -94,7 +94,7 @@
 - **언제**: `firestore.rules` · `firestore.indexes.json`을 바꿨을 때, 또는 CI와 같은 확인을 로컬에서 할 때
 - **시작 전에 읽을 규칙**: `RULES.md` R-12, R-13, R-23, R-24
 - **순서**
-  1. JDK 21이 있는지 본다 → **확인**: `java -version`이 21
+  1. JDK 25가 있는지 본다 → **확인**: `java -version`이 25
   2. `npm run rules:test` (내부적으로 `npx firebase-tools@<판> emulators:exec --only firestore …`) → **확인**: «Tests 13 passed (13)». 에뮬레이터는 `firebase.json`의 6400~6408 칸을 쓴다(firestore 6403 · websocket 6404)
   3. 시험 · 스크립트에 포트를 박지 않는다 — `FIRESTORE_EMULATOR_HOST`를 읽는다
 - **끝나면 남길 것**: `_docs/CHANGELOG.md` 한 줄. 규칙 배포는 `main` 푸시 때 §2에서 Hosting 뒤에 돈다
