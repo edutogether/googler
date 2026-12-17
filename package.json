@@ -15,7 +15,7 @@
     "visual": "node scripts/visual-regression.mjs",
     "visual:update": "node scripts/visual-regression.mjs --update",
     "motion": "node scripts/motion-check.mjs",
-    "rules:test": "npx firebase-tools@15.37.0 emulators:exec --only firestore \"vitest run src/data/firebase/firestore.rules.test.ts\""
+    "rules:test": "npx firebase-tools@16.0.1 emulators:exec --only firestore \"vitest run src/data/firebase/firestore.rules.test.ts\""
   },
   "dependencies": {
     "@sentry/react": "^11.18.0",
