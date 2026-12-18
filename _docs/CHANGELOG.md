@@ -442,3 +442,8 @@ GitHub Actions 두 워크플로(`ci.yml`, `firebase-hosting-merge.yml`)의 `node
 
 - PR #42 병합 `c8a6ec4`: `rules:test`와 배포 워크플로의 `firebase-tools`를 15.37.0 → 16.0.1, 두 워크플로 `setup-java` 21 → 25. 배포 계정의 `serviceUsageConsumer`는 읽기로 확인만 했다.
 - 배포 성공(run 50187728503): Hosting · 규칙 · 인덱스 «Deploy complete!», 403 · USER_PROJECT_DENIED 0건. 라이브 200 · motion · smoke PASS · 콘솔 오류 0. 복구 태그 `googler-freeze-20261218-pre-fbtools16-ci`.
+
+## 2026-12-18 — Dependabot 경고 10건 · hosting 액션 판 고정 (팀장 승인)
+
+- `cross-spawn` 7.0.6 → 7.1.2, `websocket-driver` 0.8.0 → 0.8.3, `minimatch`(override) 11.0.3 → 11.0.16. 판을 낮추지 않았다. PR #40 · #41의 내용을 포함한다.
+- hosting 액션에 `firebaseToolsVersion: 16.0.1`을 고정했다(R-23).
