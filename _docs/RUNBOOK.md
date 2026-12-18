@@ -58,7 +58,7 @@
 - **순서**
   1. 프리즈 태그(§7)를 먼저 찍고 가지를 딴다 → **확인**: `git branch --show-current`가 작업 가지
   2. 올릴 목록을 본다: `npm outdated` → **확인**: «Latest» 열이 올릴 대상. 상류가 못 받는 것(`typescript` 7)은 제외하고 이유를 기록한다
-  3. 올린다: `npm update` 또는 `npm install -D <패키지>@<판>`. `firebase-tools`는 `package.json`이 아니라 `rules:test` 스크립트와 워크플로의 `npx firebase-tools@<판>` 두 곳을 같이 바꾼다 → **확인**: `grep -rn "firebase-tools@" package.json .github/workflows` 두 곳이 같은 번호
+  3. 올린다: `npm update` 또는 `npm install -D <패키지>@<판>`. `firebase-tools`는 `package.json`이 아니라 `rules:test` 스크립트와 워크플로의 `npx firebase-tools@<판>` 두 곳과 배포 워크플로의 `firebaseToolsVersion`까지 세 곳을 같이 바꾼다 → **확인**: `grep -rn "firebase-tools@" package.json .github/workflows` 모두 같은 번호(`firebaseToolsVersion` 포함)
   4. 고정 액션은 해시 고정을 유지해 최신 태그의 커밋 해시로 바꾼다(`gh api repos/<소유자>/<저장소>/releases/latest`, 그리고 태그의 해시) → **확인**: `grep -n "uses:" .github/workflows/*.yml`
   5. **Sentry를 올렸다면 다시 확인한다**: `src/main.tsx`에 `dataCollection` 엄격 기준선이 있고, 같은 옵션으로 초기화한 클라이언트의 통합 목록에 `BrowserSession`이 없다 → **확인**: 임시 시험 파일에서 `Sentry.init({... integrations: (d) => d.filter((i) => i.name !== 'BrowserSession'), dataCollection: {...}})` 뒤 `Object.keys(Sentry.getClient()._integrations)`를 던져 보고(시험 파일은 지운다)
   6. 새 린트 규칙이 걸리면 규칙을 끄지 않고 코드를 고친다(R-28) → **확인**: `npm run lint` 오류 0

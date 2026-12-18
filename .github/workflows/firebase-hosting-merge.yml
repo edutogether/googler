@@ -44,6 +44,7 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_BE_A_G00GLER }}
           channelId: live
           projectId: be-a-g00gler
+          firebaseToolsVersion: 16.0.1
       # continue-on-error keeps a rules/index deploy failure from blocking
       # the Hosting deploy above, which is the part every push actually
       # needs to succeed — never reorder this step before Hosting deploy
