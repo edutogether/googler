@@ -447,3 +447,4 @@ GitHub Actions 두 워크플로(`ci.yml`, `firebase-hosting-merge.yml`)의 `node
 
 - `cross-spawn` 7.0.6 → 7.1.2, `websocket-driver` 0.8.0 → 0.8.3, `minimatch`(override) 11.0.3 → 11.0.16. 판을 낮추지 않았다. PR #40 · #41의 내용을 포함한다.
 - hosting 액션에 `firebaseToolsVersion: 16.0.1`을 고정했다(R-23).
+- 배포 완료(PR #43 병합 `0a1a23d`, 팀장 승인): run 50188932926 성공, hosting · 규칙 모두 `firebase-tools@16.0.1`, 403 0건. 라이브 200 · motion · smoke PASS · 콘솔 오류 0. #40 · #41 닫음, Dependabot 열린 경고 0건.
