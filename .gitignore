@@ -47,3 +47,13 @@ _backups/
 
 # Codex 로컬 설정(사용자 권한 설정 상속 파일) — 저장소에 올리지 않는다
 .codex/
+
+# CONVENTIONS §7 표준에서 빠졌던 것 (2026-12-19 gram 받기 전 정리)
+.claude/scheduled_tasks.json
+.claude/routines/.state/
+.claude/checkpoints/
+.claude/mailbox/
+.claude/agent-registry.json
+.claude/agent-memory-local
+.claude/first-run
+.claude/assistant-daemon-state.json
