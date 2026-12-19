@@ -453,5 +453,5 @@ GitHub Actions 두 워크플로(`ci.yml`, `firebase-hosting-merge.yml`)의 `node
 
 - 뒤처진 13개(`@sentry/react` 11.28.0 · `firebase` 13.5.1 · `lucide-react` 1.94.0 · `eslint` 10.17.0 · `vite` 8.4.4 · `jsdom` 31.3.0 등)를 잠금 파일에서 최신으로 올렸다. 올리지 못한 것은 TypeScript 7 하나(`typescript-eslint` 8.76.0 peer가 아직 `<6.1.0`). 이 판에는 `overrides` 두 줄이 있었는데 모두 올려 주는 고정이 아니라 낮추는 고정이 되어 있어 아래 항목에서 걷었다.
 - `npm run typecheck` · `lint` 통과, `test:run` 137 통과 · 13 건너뜀(규칙 시험 파일 1개 — 에뮬레이터 필요), `rules:test` 13/13 통과(에뮬레이터 실제 기동), `npm audit` 0, `motion` 통과, `visual` 40장 기준과 일치(차이 0.01% 이하). Sentry 개인정보 설정 · `BrowserSession` 제외 유지 확인. 배포하지 않음.
-- `package.json`의 `overrides`를 전부 걷었다: `@grpc/grpc-js` 1.13.7(firebase 13.5.1이 `~1.14.7`을 요구해 낮추는 고정이었음 → 1.14.7로 잡힘), `minimatch` 11.0.16(상류 범위 `^11.0.x`로 충분, 최신 11.0.16이 잡힘). `npm audit` 0, `rules:test` 13/13 · `test:run` 137 통과 · `motion` · `visual` 40장 통과.
+- `package.json`의 `overrides`를 전부 걷었다: `@grpc/grpc-js` 1.13.7(firebase 13.5.1이 `~1.14.7`을 요구해 낮추는 고정이었음 → 1.14.7로 잡힘), `minimatch` 11.0.16(상류 범위 `^11.0.x`로 충분, 12/19 잠금은 11.0.19). `npm audit` 0, `rules:test` 13/13 · `test:run` 137 통과 · `motion` · `visual` 40장 통과.
 - hosting 액션 `action-hosting-deploy` 0.11.0 → 0.12.0(커밋 해시 `29553fc` 고정). 배포 때 처음 돈다.
