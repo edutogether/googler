@@ -448,3 +448,8 @@ GitHub Actions 두 워크플로(`ci.yml`, `firebase-hosting-merge.yml`)의 `node
 - `cross-spawn` 7.0.6 → 7.1.2, `websocket-driver` 0.8.0 → 0.8.3, `minimatch`(override) 11.0.3 → 11.0.16. 판을 낮추지 않았다. PR #40 · #41의 내용을 포함한다.
 - hosting 액션에 `firebaseToolsVersion: 16.0.1`을 고정했다(R-23).
 - 배포 완료(PR #43 병합 `0a1a23d`, 팀장 승인): run 50188932926 성공, hosting · 규칙 모두 `firebase-tools@16.0.1`, 403 0건. 라이브 200 · motion · smoke PASS · 콘솔 오류 0. #40 · #41 닫음, Dependabot 열린 경고 0건.
+
+## 2026-12-19 — 의존성 최신화 (지시 Bumm님 12/19, RULES R-37)
+
+- 뒤처진 13개(`@sentry/react` 11.28.0 · `firebase` 13.5.1 · `lucide-react` 1.94.0 · `eslint` 10.17.0 · `vite` 8.4.4 · `jsdom` 31.3.0 등)를 잠금 파일에서 최신으로 올렸다. TypeScript 7만 남음 — `typescript-eslint` 8.76.0 peer가 아직 `<6.1.0`.
+- `npm run typecheck` · `lint` 통과, `test:run` 137 통과 · 13 건너뜀(규칙 시험 파일 1개 — 에뮬레이터 필요), `rules:test` 13/13 통과(에뮬레이터 실제 기동), `npm audit` 0, `motion` 통과, `visual` 40장 기준과 일치(차이 0.01% 이하). Sentry 개인정보 설정 · `BrowserSession` 제외 유지 확인. 배포하지 않음.
