@@ -455,3 +455,7 @@ GitHub Actions 두 워크플로(`ci.yml`, `firebase-hosting-merge.yml`)의 `node
 - `npm run typecheck` · `lint` 통과, `test:run` 137 통과 · 13 건너뜀(규칙 시험 파일 1개 — 에뮬레이터 필요), `rules:test` 13/13 통과(에뮬레이터 실제 기동), `npm audit` 0, `motion` 통과, `visual` 40장 기준과 일치(차이 0.01% 이하). Sentry 개인정보 설정 · `BrowserSession` 제외 유지 확인. 배포하지 않음.
 - `package.json`의 `overrides`를 전부 걷었다: `@grpc/grpc-js` 1.13.7(firebase 13.5.1이 `~1.14.7`을 요구해 낮추는 고정이었음 → 1.14.7로 잡힘), `minimatch` 11.0.16(상류 범위 `^11.0.x`로 충분, 12/19 잠금은 11.0.19). `npm audit` 0, `rules:test` 13/13 · `test:run` 137 통과 · `motion` · `visual` 40장 통과.
 - hosting 액션 `action-hosting-deploy` 0.11.0 → 0.12.0(커밋 해시 `29553fc` 고정). 배포 때 처음 돈다.
+
+## 2026-12-20 — 배포 · 프리즈 (지시 Bumm님 12/20, 팀장 전달)
+
+- 배포 완료(PR #44 병합 `4aeab13`): 의존성 최신화 · overrides 걷기 · hosting 액션 0.12.0. run 50503678587 성공(Hosting · 규칙 · 인덱스, firebase-tools 16.0.1, 403 0건), CodeQL · Verify 성공. 라이브 200 · motion · smoke PASS · 콘솔 오류 0. 되돌릴 자리 `googler-freeze-20261220-pre-deps-release`, 프리즈 `googler-freeze-20261220-audited-100`.

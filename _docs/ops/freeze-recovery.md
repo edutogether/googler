@@ -4,7 +4,9 @@
 사람이 실제로 따라 하는 백업·복구 절차라 `_docs/ops/`에 둔다.
 `CLAUDE.md`의 "현재 상태" 섹션에 최신 태그 이름만 요약돼 있다.
 
-## 전시 프리즈 — 복구 지점 (최신: 2026-10-31)
+## 전시 프리즈 — 복구 지점 (최신: 2026-12-20)
+
+**태그 `googler-freeze-20261220-audited-100`** (`4aeab13`) = 2026-12-20 종합감사 전 항목 10/10 · 배포 완료 지점(의존성 최신화 · overrides 걷기 · firebase-tools 16.0.1 · hosting 액션 0.12.0; 라이브 smoke 통과). 태그 메시지에 요약. 아래는 그 직전 지점이다.
 
 **태그 `googler-freeze-20261031-audited-100`** = 2026-10-31 수시 종합감사 완료 지점(개발 도구 부품 고정으로 `npm audit` 0, 훅 실행 권한, 쓰이지 않는 override 제거; 라이브 smoke 통과). 태그 메시지에 요약. 아래는 그 직전 지점이다.
 
@@ -25,7 +27,7 @@
 이후 수정으로 뭔가 망가졌을 때 복구 절차 (디버깅하지 말고 바로 복원):
 
 ```bash
-git checkout googler-freeze-20261031-audited-100 -- .
+git checkout googler-freeze-20261220-audited-100 -- .
 ```
 
 그 다음 변경사항 확인 후 커밋·푸시하면 Firebase Hosting(`https://googler.edutogether.kr/`, 구 주소 `g00gler.web.app`도 동일하게 갱신됨)이 검증된 상태로 재배포된다.

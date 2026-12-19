@@ -118,7 +118,7 @@
 - **시작 전에 읽을 규칙**: `RULES.md` R-31, R-32, R-26, R-27
 - **순서**
   1. `COMMON_STANDARDS.md` §4~§7 원문을 읽는다(채점 보정 · 보고 형식 · Sonnet+Opus 역할분리) → **확인**: 읽은 절 번호를 보고에 적는다
-  2. 마지막 프리즈 이후 바뀐 것을 센다: `git rev-list --count googler-freeze-20261031-audited-100..main` (문서에 숫자를 박지 않는다)
+  2. 마지막 프리즈 이후 바뀐 것을 센다: `git rev-list --count googler-freeze-20261220-audited-100..main` (문서에 숫자를 박지 않는다)
   3. 이번 감사 때 함께 볼 것: `typescript` 7이 상류(`typescript-eslint`)에서 풀렸는지(`npm view typescript-eslint peerDependencies`), Sentry 설정(§3 ⑤)
   4. 발견한 결함은 전부 고치고 재채점한다 → **확인**: 결함 목록과 점수가 1:1
 - **끝나면 남길 것**: `_docs/CHANGELOG.md`, 10/10이면 `…-audited-100` 태그(§7)와 `CLAUDE.md` 점수 줄
