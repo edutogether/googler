@@ -459,3 +459,7 @@ GitHub Actions 두 워크플로(`ci.yml`, `firebase-hosting-merge.yml`)의 `node
 ## 2026-12-20 — 배포 · 프리즈 (지시 Bumm님 12/20, 팀장 전달)
 
 - 배포 완료(PR #44 병합 `4aeab13`): 의존성 최신화 · overrides 걷기 · hosting 액션 0.12.0. run 50503678587 성공(Hosting · 규칙 · 인덱스, firebase-tools 16.0.1, 403 0건), CodeQL · Verify 성공. 라이브 200 · motion · smoke PASS · 콘솔 오류 0. 되돌릴 자리 `googler-freeze-20261220-pre-deps-release`, 프리즈 `googler-freeze-20261220-audited-100`.
+
+## 2027-01-01 — 분기 종합감사 (2026-12-31 분)
+
+- 새 결함 3건을 고쳤다(`work`): 개발 도구 `minimatch` · `@isaacs/nonrecursive-glob-match` 보안 권고(moderate 2건, `npm audit` 0), 지난 판 패키지 6개(`@sentry/react` 11.30.0 · `vite` 8.4.6 등, 남은 것은 상류에 막힌 `typescript` 7), `CLAUDE.md` 커밋 수 명령의 낡은 태그. 다음 정기감사 2027-03-31. Sentry 이 앱 프로젝트의 이슈는 연결 권한(403)으로 확인하지 못했다.
