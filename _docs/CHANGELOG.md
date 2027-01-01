@@ -460,6 +460,12 @@ GitHub Actions 두 워크플로(`ci.yml`, `firebase-hosting-merge.yml`)의 `node
 
 - 배포 완료(PR #44 병합 `4aeab13`): 의존성 최신화 · overrides 걷기 · hosting 액션 0.12.0. run 50503678587 성공(Hosting · 규칙 · 인덱스, firebase-tools 16.0.1, 403 0건), CodeQL · Verify 성공. 라이브 200 · motion · smoke PASS · 콘솔 오류 0. 되돌릴 자리 `googler-freeze-20261220-pre-deps-release`, 프리즈 `googler-freeze-20261220-audited-100`.
 
+## 2027-01-01 — 분기 감사분 배포 (대표님 승인, 팀장 전달)
+
+- PR 46 머지(`53791be`) → 배포 run 53131070051 성공(Hosting · Firestore 규칙). 라이브 200 · smoke PASS · motion 통과 · 콘솔 로그 0건. 화면 변화 없음. 되돌릴 자리 `4aeab13`(`googler-freeze-20261220-audited-100`).
+- 태그 · 릴리스 `googler-freeze-20270101-audited-100`. 머지 때 지워진 원격 `work`는 되살렸다.
+- 인증서: 2026-12-31 22:24 GMT에 저절로 갱신돼 만료 2027-02-03 → 2027-03-31. 재확인은 2027-03-15(RUNBOOK §9).
+
 ## 2027-01-01 — 분기 종합감사 (2026-12-31 분)
 
 - 새 결함 3건을 고쳤다(`work`): 개발 도구 `minimatch` · `@isaacs/nonrecursive-glob-match` 보안 권고(moderate 2건, `npm audit` 0), 지난 판 패키지 6개(`@sentry/react` 11.30.0 · `vite` 8.4.6 등, 남은 것은 상류에 막힌 `typescript` 7), `CLAUDE.md` 커밋 수 명령의 낡은 태그. 다음 정기감사 2027-03-31. Sentry 이 앱 프로젝트의 이슈는 연결 권한(403)으로 확인하지 못했다.
